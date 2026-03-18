@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.sqlite
+.vscode/
+dist/
+build/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
